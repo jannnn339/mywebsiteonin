@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>http://MyWebsiteOnin.com/</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fdfbfb, #ebedee);
+      color: #1e293b;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+      color: white;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    /* SLIDESHOW */
+    .slideshow {
+      position: relative;
+      max-width: 400px;
+      margin: 30px auto 0;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      height: 300px;
+    }
+
+    .slides {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .slides img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    .slides img.active {
+      opacity: 1;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      text-align: center;
+      padding: 15px;
+      background: rgba(255,255,255,0.7);
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #475569;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #a855f7;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.6);
+      border-radius: 25px;
+      padding: 30px;
+      margin-bottom: 25px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      backdrop-filter: blur(15px);
+      transition: 0.4s;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      color: #a855f7;
+    }
+
+    .social {
+      margin-top: 15px;
+      font-size: 1.2rem;
+    }
+
+    .social i {
+      margin-right: 8px;
+      color: #1877f2;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Pancratius Onin T. Sicat</h1>
+  <p>Unlock your natural potential</p>
+
+  
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#hobby">Hobby</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <div class="card">
+    <h2>About Me</h2>
+    <p>
+      Hi, my name is Onin. I’m a student who enjoys learning new things and improving my skills every day. I’m especially interested in technology, creativity, and exploring ideas that can help me grow both academically and personally.
+      <br><br>
+      In my free time, I like watching movies, listening to music, and sometimes working on small projects like writing or creating content. I’m someone who values responsibility, respect, and always trying to do my best in whatever I do.
+      <br><br>
+      I may not be perfect, but I’m always willing to learn, adapt, and challenge myself to become a better version of who I am today.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="card">
+    <h2>Skills</h2>
+    <ul>
+      <li>Flexible – I can adjust my approach and attitude easily depending on the situation or task.</li>
+      <li>Strong Emotional Intelligence – I understand and manage my emotions well while also being aware of and respectful toward others’ feelings.</li>
+      <li>Adaptability to Different Environments – I can quickly adjust and feel comfortable in new surroundings or situations.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="hobby">
+  <div class="card">
+    <h2>Hobbies</h2>
+    <p>
+      One of my favorite hobbies is playing e-games. I enjoy games like Mobile Legends: Bang Bang and Call of Duty: Mobile because they are fun, competitive, and help me improve my focus and teamwork skills. Playing with friends also makes it more exciting and enjoyable.
+      <br><br>
+      Aside from gaming, I also love playing basketball. It keeps me active and healthy while allowing me to bond with friends. I enjoy practicing my shooting, dribbling, and teamwork on the court. Watching players like LeBron James also inspires me to improve my game.
+      <br><br>
+      I also enjoy riding my own motorcycle and going on trips to nature. Driving through peaceful places like mountains, fields, or beaches helps me relax and clear my mind. It’s one of my favorite ways to unwind and enjoy freedom while appreciating the beauty of nature.
+      <br><br>
+      These hobbies help me relax, have fun, and develop both my mental and physical skills.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Email: onintorress16@gmail.com</p>
+    <div class="social">
+      <i class="fab fa-facebook"></i> Pancratius Onin T. Sicat
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Pancratius Onin T. Sicat</p>
+</footer>
+
+<script>
+// scroll animation
+const cards = document.querySelectorAll('.card');
+function revealCards() {
+  const trigger = window.innerHeight * 0.85;
+  cards.forEach(card => {
+    if (card.getBoundingClientRect().top < trigger) {
+      card.classList.add('show');
+    }
+  });
+}
+window.addEventListener('scroll', revealCards);
+window.addEventListener('load', revealCards);
+
+
+</script>
+
+</body>
+</html>
